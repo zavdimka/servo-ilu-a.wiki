@@ -4,6 +4,14 @@
 
 Сервопривод совместим с [Dynamixel Protocol 1](http://emanual.robotis.com/docs/en/dxl/protocol1/)
 
+***Запуск python примеров***
+
+Для работы потребуется python3 и установленные библиотеки dynamixel_sdk, serial,  matplotlib
+
+graph_demo.py - показывает в реальном времени динамические характеристики сервомотораю
+
+control.py - утилита с командным интерфейсом для настройки параметров.
+
 **Поддерживаемые команды**
 *  PING_INSTR 0x01
 *  READ_INSTR 0x02
